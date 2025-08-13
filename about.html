@@ -1,0 +1,1008 @@
+<!DOCTYPE html>
+<html lang="">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="shortcut icon" type="image/png" href="./images/logo-20250508024323.png">
+    <title>Bdstock24</title>
+
+    <meta name="description" content="বিডি স্টক ২৪ একটি নির্ভরযোগ্য বিনিয়োগ প্লাটফ্রম, যা সর্ব-সাধারণের জন্য উন্মুক্ত।">
+    <meta name="keywords"
+        content="BdStock24, investment website, real investment website, Money making website, real invest, trusted investment website,">
+    <meta name="author" content="BdStock24.com">
+    <link rel="canonical" href="https://www.bdstock24.com/" />
+
+    <!-- Open Graph (Facebook & others) -->
+    <meta property="og:title" content="BdStock24 - Money is waiting for you.">
+    <meta property="og:description" content="বিডি স্টক ২৪ - নিরাপদ এবং সহজ বিনিয়োগের আজই রেজিস্ট্রেশন করুন।">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.bdstock24.com/">
+    <meta property="og:image" content="apps/icons/icon-192x192.png">
+
+    <!-- Twitter Card -->
+    <meta name=" twitter:card" content="summary_large_image">
+    <link rel="apple-touch-icon" href="apps/icons/icon-192x192.png">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black">
+    <meta name="apple-mobile-web-app-title" content="Bdstock24 || Your Trusted Invest partner">
+
+    <meta name="twitter:title" content="BdStock24 - Your Trusted Invest partner">
+    <meta name="twitter:description"
+        content="বিডি স্টক ২৪ একটি নির্ভরযোগ্য বিনিয়োগ প্লাটফ্রম, যা সর্ব-সাধারণের জন্য উন্মুক্ত।">
+    <meta name="twitter:image" content="apps/icons/icon-192x192.png">
+
+    <!-- Favicon -->
+    <link rel="icon" href="apps/icons/icon-192x192.png" type="image/x-icon">
+
+    <!-- Robots -->
+    <meta name="robots" content="index, follow">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+    <link href="https://fonts.maateen.me/solaiman-lipi/font.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+    <link rel="icon" href="apps/icons/icon-192x192.png">
+
+    <link rel="apple-touch-icon" href="apps/icons/icon-192x192.png">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black">
+    <meta name="apple-mobile-web-app-title" content="Bdstock24 || Your Trusted Invest partner">
+
+
+
+    <!-- manifest meta -->
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <link rel="manifest" href="js/manifest.json" />
+
+    <link rel="manifest" href="js//manifest.json">
+    <script>
+        if ('serviceWorker' in navigator) {
+            navigator.serviceWorker.register('js/sw.js');
+        }
+    </script>
+
+
+</head>
+
+
+
+
+<body style="line-height: 1.6;">
+
+
+    <button id="installBtn"
+        style="display:none; position: fixed; top: 20px; right: 20px; border-radius:10px; z-index: 9999; font-family: 'SolaimanLipi', sans-serif;">
+        📲 ইন্সটল এপ্স
+    </button>
+
+    <script>
+        let deferredPrompt;
+        const installBtn = document.getElementById('installBtn');
+
+        window.addEventListener('beforeinstallprompt', (e) => {
+            e.preventDefault();
+            deferredPrompt = e;
+            installBtn.style.display = 'block';
+
+            installBtn.addEventListener('click', () => {
+                installBtn.style.display = 'none';
+                deferredPrompt.prompt();
+                deferredPrompt.userChoice.then((choiceResult) => {
+                    if (choiceResult.outcome === 'accepted') {
+                        console.log('User accepted the install prompt');
+                    } else {
+                        console.log('User dismissed the install prompt');
+                    }
+                    deferredPrompt = null;
+                });
+            });
+        });
+    </script>
+
+</body>
+
+<header class="navbar"
+    style="background: linear-gradient(to right, #6c757d, #495057); color: white; padding: 20px; text-align: center; font-size: 22px; font-weight: bold; box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2); letter-spacing: 1px;">
+    <div class="container-fluid">
+        <a class="" data-bs-toggle="offcanvas" href="#offcanvasExample" role="button" aria-controls="offcanvasExample">
+            <button class="toggle-btn" onclick="toggleSidebar()">☰</button>
+
+        </a>
+        <div class="logo" onclick="document.location='https://bdstock24.com'" style="cursor: pointer;">
+            <img src="./images/logo-20250508024323.png"
+                style="display: block;position: relative;padding: 3px 15px;height: 44px;">
+        </div>
+        <div class="logo"></div>
+        <div class="offcanvas offcanvas-start" tabindex="-1" id="offcanvasExample"
+            aria-labelledby="offcanvasExampleLabel" style="">
+
+            <div class="sidebar" id="sidebar">
+                <div class="sidebar-header">
+                    <span style="font-family: 'SolaimanLipi', sans-serif; font-size: 20px;">
+                        <img src="./images/logo-20250508024323.png"
+                            style="display: block;z-index: 1070;position: relative;padding: 3px 15px;height: 44px;">
+                    </span>
+                </div>
+                <div class="sidebar-body">
+                    <a href="#" class="" title="হোম" style="background: #f60;"><span> ব্যালেন্সঃ 0.00 </span></a>
+                    <!--<a href="#" class="" title="হোম" style="background: #f60;"><span>প্রফিট ব্যালেন্সঃ  0.00 </span></a>-->
+                    <a href="#" onclick="document.location='https://bdstock24.com'" class="" title="হোম"><i
+                            class="bi bi-house-door"></i><span> হোম</span></a>
+                    <a href="#" onclick="document.location='profile.php'" class="" title="প্রোফাইল"><i
+                            class="bi bi-person-circle"></i><span> প্রোফাইল</span></a>
+                    <a href="#" onclick="document.location='wallet.php'" class="" title="ওয়ালেট"><i
+                            class="bi bi-wallet2"></i><span> ওয়ালেট</span></a>
+                    <a href="#" onclick="document.location='sharehistory.php'" class="" title="বিনিয়োগ হিষ্টোরী"><i
+                            class="bi bi-graph-up"></i><span> বিনিয়োগ হিষ্টোরী</span></a>
+                    <a href="#" onclick="document.location='statement.php'" class="" title="স্টেটমেন্ট"><i
+                            class="bi bi-file-earmark-text"></i><span> স্টেটমেন্ট</span></a>
+                    <a href="#" onclick="document.location='raferal.php'" class="" title="রেফারাল"><i
+                            class="bi bi-link-45deg"></i><span> রেফারাল</span></a>
+                    <!--<a href="#" onclick="document.location='support'" class="" title="কন্টাক সাপোর্ট"><i class="bi bi-headset"></i><span> কন্টাক সাপোর্ট</span></a>-->
+                    <a href="#" onclick="document.location='logout.php'" class="" title="লগ আউট"><i
+                            class="bi bi-box-arrow-right"></i><span> লগ আউট</span></a>
+                    <hr>
+                    <a href="#" onclick="document.location='contact.php'" class="" title="যোগাযোগ  "><i
+                            class="far fa-address-card"></i><span> যোগাযোগ </span></a>
+
+                    <a href="#" onclick="document.location='about.php'" class="active" title="এবাউট "><i
+                            class="fa fa-signal"></i><span> বিডি স্টক (NBR)</span></a>
+
+
+
+
+                    <a href="---" onclick="document.location='tutorial.php'" class="" title="টিউটোরিয়াল"><i
+                            class="fas fa-chalkboard-user"></i><span> টিউটোরিয়াল </span></a>
+
+
+                    <a href="#" onclick="document.location='policy.php'" class="" title="পলিসি "><i
+                            class="fa fa-legal"></i><span> পলিসি </span></a>
+
+                </div>
+            </div>
+
+
+        </div>
+    </div>
+</header>
+<style>
+    @font-face {
+        font-family: 'SolaimanLipi';
+        src: url('https://cdn.jsdelivr.net/gh/sh4hids/solaimanlipi-web/solaimanlipi.woff') format('woff');
+        font-weight: normal;
+        font-style: normal;
+    }
+
+
+
+    .card-container {
+        display: flex;
+        gap: 20px;
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 20px;
+    }
+
+    .card {
+        width: 120px;
+        height: 120px;
+        background: linear-gradient(145deg, #696262, #797777);
+        border-radius: 20px;
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.4);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        transition: transform 0.4s ease, box-shadow 0.4s ease;
+        cursor: pointer;
+        border: 1px solid #555;
+        animation: fadeIn 1s ease forwards;
+    }
+
+    .card:hover {
+        transform: translateY(-8px) scale(1.05);
+        box-shadow: 0 15px 30px rgba(0, 0, 0, 0.6);
+    }
+
+    .icon {
+        font-size: 30px;
+        margin-bottom: 10px;
+        color: #ffffff;
+    }
+
+    .label {
+        font-size: 16px;
+        font-weight: 700;
+        color: #ffffff;
+        font-family: 'SolaimanLipi', sans-serif;
+    }
+
+    a {
+        color: inherit;
+        text-decoration: none;
+    }
+
+    @keyframes fadeIn {
+        from {
+            opacity: 0;
+            transform: scale(0.8);
+        }
+
+        to {
+            opacity: 1;
+            transform: scale(1);
+        }
+    }
+</style>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+<div class="container">
+
+    <div class="scroll-ticker" style="margin-top:10px;">
+        <marquee behavior="scroll" direction="left" scrollamount="6"
+            style="background-color:#000;font-weight: 600;color:#fff;">
+            <span id="" style="color: #28a745;margin-right:10px;">📢 উত্তোলন পাওয়ার পরে দয়া করে আমাদের ফেসবুক ভিডিওতে
+                স্ক্রিনশট সহ রিভিউ দিবেন। 🟢 দ্রুততার সাথে মূলধন জমা করতে অটো পেমেন্ট ব্যবহার করুন, ট্রানজেকশন নাম্বার
+                দিয়ে ভেরিফাই করতে ভূলবেন না। 🟢</span>
+            <span id="ticker-content" style="color: #fff;">
+                <span style="margin-right: 20px; " id="scroll_company_item-7">শুভ ফার্মাসিউটিক্যালস: <i
+                        style="font-style: normal;">0% </i></span>
+                <span style="margin-right: 20px; " id="scroll_company_item-8">স্কয়ার ফার্মা: <i
+                        style="font-style: normal;">0% </i></span>
+                <span style="margin-right: 20px; " id="scroll_company_item-9">জনসন লিন্ডা: <i
+                        style="font-style: normal;">0% </i></span>
+                <span style="margin-right: 20px; " id="scroll_company_item-10">এশিয়া (ACME): <i
+                        style="font-style: normal;">0% </i></span>
+                <span style="margin-right: 20px; " id="scroll_company_item-11">ইউনাইটেড পাওয়ার: <i
+                        style="font-style: normal;">0% </i></span>
+                <span style="margin-right: 20px; " id="scroll_company_item-12">রূপালী ব্যাংক পাওয়ার: <i
+                        style="font-style: normal;">0% </i></span>
+                <span style="margin-right: 20px; " id="scroll_company_item-13">এমপাওয়ার: <i
+                        style="font-style: normal;">0% </i></span>
+                <span style="margin-right: 20px; " id="scroll_company_item-14">প্রাইম পাওয়ার: <i
+                        style="font-style: normal;">0% </i></span>
+                <span style="margin-right: 20px; " id="scroll_company_item-15">এলইজিপি (EGCB): <i
+                        style="font-style: normal;">0% </i></span>
+                <span style="margin-right: 20px; " id="scroll_company_item-16">বাংলাদেশ টেলিকম: <i
+                        style="font-style: normal;">0% </i></span>
+                <span style="margin-right: 20px; " id="scroll_company_item-17">বাংলালিংক: <i
+                        style="font-style: normal;">0% </i></span>
+                <span style="margin-right: 20px; " id="scroll_company_item-18">গ্রামীণফোন: <i
+                        style="font-style: normal;">0% </i></span>
+                <span style="margin-right: 20px; " id="scroll_company_item-19">রবি এক্সিয়াটা: <i
+                        style="font-style: normal;">0% </i></span>
+                <span style="margin-right: 20px; " id="scroll_company_item-20">ইউনিলিভার: <i
+                        style="font-style: normal;">0% </i></span>
+                <span style="margin-right: 20px; " id="scroll_company_item-21">প্রকাশনার মিলস: <i
+                        style="font-style: normal;">0% </i></span>
+                <span style="margin-right: 20px; " id="scroll_company_item-22">ড্যানোন–বাংলাদেশ: <i
+                        style="font-style: normal;">0% </i></span>
+                <span style="margin-right: 20px; " id="scroll_company_item-23">পেপসিকো (বাংলাদেশ): <i
+                        style="font-style: normal;">0% </i></span>
+                <span style="margin-right: 20px; " id="scroll_company_item-24">সিপিডিএস লিমিটেড: <i
+                        style="font-style: normal;">0% </i></span>
+                <span style="margin-right: 20px; " id="scroll_company_item-25">টেলিকম আইটি সলিউশন: <i
+                        style="font-style: normal;">0% </i></span>
+                <span style="margin-right: 20px; " id="scroll_company_item-26">আইটি ডি–বিসি: <i
+                        style="font-style: normal;">0% </i></span>
+                <span style="margin-right: 20px; " id="scroll_company_item-27">সিলেট সিমেন্ট: <i
+                        style="font-style: normal;">0% </i></span>
+                <span style="margin-right: 20px; " id="scroll_company_item-28">মাল্টিপারপাস সিমেন্ট: <i
+                        style="font-style: normal;">0% </i></span>
+                <span style="margin-right: 20px; " id="scroll_company_item-29">লার্চ সিমেন্ট: <i
+                        style="font-style: normal;">0% </i></span>
+                <span style="margin-right: 20px; " id="scroll_company_item-30">প্রিমিয়া সিমেন্ট: <i
+                        style="font-style: normal;">0% </i></span>
+                <span style="margin-right: 20px; " id="scroll_company_item-31">বিনিময় টেক্সটাইল: <i
+                        style="font-style: normal;">0% </i></span>
+                <span style="margin-right: 20px; " id="scroll_company_item-32">ইস্টার্ন টেক্সটাইল: <i
+                        style="font-style: normal;">0% </i></span>
+                <span style="margin-right: 20px; " id="scroll_company_item-33">সেমিটেক্স লিমিটেড: <i
+                        style="font-style: normal;">0% </i></span>
+                <span style="margin-right: 20px; " id="scroll_company_item-34">সিটি ইন্স্যুরেন্স: <i
+                        style="font-style: normal;">0% </i></span>
+                <span style="margin-right: 20px; " id="scroll_company_item-35">নিট ইন্স্যুরেন্স: <i
+                        style="font-style: normal;">0% </i></span>
+                <span style="margin-right: 20px; " id="scroll_company_item-36">আর,এফ,এল: <i
+                        style="font-style: normal;">0% </i></span>
+                <span style="margin-right: 20px; " id="scroll_company_item-37">সিঙ্গার বাংলাদেশ: <i
+                        style="font-style: normal;">0% </i></span>
+                <span style="margin-right: 20px; " id="scroll_company_item-38">ওয়ালটন হাই-টেক: <i
+                        style="font-style: normal;">0% </i></span>
+                <span style="margin-right: 20px; " id="scroll_company_item-39">ইলেক্ট্রো সেন্সর: <i
+                        style="font-style: normal;">0% </i></span>
+            </span>
+        </marquee>
+    </div>
+    <div class="card-container">
+        <div class="container">
+            <h2 style="margin-bottom: 20px; color: #333; font-weight: bold; font-family: 'SolaimanLipi', sans-serif;">
+                আমাদের সম্পর্কে জানুন</h2>
+            <img src="BANGLADESH STOCK LIMITED.jpg" alt="TIN Certificate" style="width:100%; border-radius:12px;" />
+        </div>
+    </div>
+
+
+
+
+    <footer
+        style="background: var(--accent); color: white; text-align: center; padding: 14px; margin-top: 40px; font-size: 15px;">
+        &copy; ২০২৫ বাংলাদেশ স্টক মার্কেট | সর্বস্বত্ব সংরক্ষিত
+    </footer>
+
+    <div class="footer-note">
+        <center> বিডি স্টকে বিনিয়োগ করুন। <br> ঝামেলাহীন থাকুন এবং নিচিন্তে প্রোফিট পান প্রতিদিন। </center>
+    </div>
+
+
+    <center>
+        <p> © 2025 Bdstock24.com. All rights reserved.</p>
+    </center>
+</div>
+<!-- Modal -->
+<div class="modal fade" id="buyShareModal" tabindex="-1" aria-labelledby="buyShareModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content"
+            style="background: #e0e0e0; color: white;     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2); ">
+            <div class="modal-header">
+                <h1 class="modal-title fs-5" id="buyShareModalLabel" style="width: 100%;"> বিনিয়োগের বিস্তারিত </h1>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body" style="padding-top: 0;">
+                <div class="msg"></div>
+                <input type="hidden" class="company_id" id="company_id">
+
+                <div class="modal-title" id="companyName"
+                    style="border: 2px solid #c1b9b9;background: #ffff003d;margin-bottom: 15px;border-radius: 5px;">
+                </div>
+                <div class="info-row">
+                    <span><strong id="availableShares"></strong></span>
+                    <span>💰 প্রোফিটের পার্সেন্টঃ <strong id="sharePrice"></strong></span>
+                </div>
+                <div class="input-group" style="flex-direction: column;">
+                    <label for="quantity" style="color: #444;display: flex;justify-content: space-between;">
+                        <span>বিনিয়োগের পরিমান লিখুনঃ</span>
+                        <span id="current_parcent_data"></span>
+                    </label>
+                    <input type="number" id="quantity" min="" value="500" oninput="calculateTotal()">
+                    <div class="total-output"><i class="fas fa-hand-holding-usd"></i> মোট প্রোফিট পাবেনঃ ৳ <span
+                            id="totalCost"></span> <span id="work_time"></span></div>
+                </div>
+                <button class="confirm-btn " id="confirm-btn-buyNow" style="font-family: 'SolaimanLipi', sans-serif;">✅
+                    বিনিয়োগ নিশ্চিত করুন</button>
+
+
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="saleShareModal" tabindex="-1" aria-labelledby="saleShareModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content"
+            style="background: #e0e0e0; color: white;     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2); ">
+            <div class="modal-header">
+                <h1 class="modal-title fs-5" id="buyShareModalLabel" style="width: 100%;">বাতিল বিস্তারিত</h1>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body" style="padding: 0 5px 15px 5px;">
+                <div class="msg"></div>
+
+                <div class="modal-title" id=""
+                    style="border: 2px solid #c1b9b9;background: #ffff003d;margin-bottom: 15px;border-radius: 5px;line-height: 23px;">
+                    <span style="display: block;font-size: 24px;padding: 5px 10px;"><strong
+                            id="sale_companyName"></strong></span>
+                    <span style="font-size: 15px;display: block;">( বিনিয়োগের পরিমান : <strong
+                            id="shareshonkha"></strong>)</span>
+                </div>
+                <div class="info-row">
+                    <input type="hidden" id="share_id">
+                    <span id="share_buy_info" style="width: 100%;border: 1px solid #0000001c;padding: 3px 3px;">
+                        <span
+                            style="display: block;text-align: center;font-weight: bold;border-bottom: 1px solid #0000001c;margin-bottom: 5px;">🔄
+                            বিবরনঃ</span>
+
+                        <span style="display: block;">
+                            <span style="display: flex;justify-content: space-between;">
+                                <span style="width: 100%;">🔄 মূল্যঃ </span>
+                                <span style="width: 100%;text-align: right;"><strong id="buy_price"></strong> ৳</span>
+                            </span>
+                        </span>
+
+                        <span style="display: block;">
+                            <span style="display: flex;justify-content: space-between;">
+                                <span style="width: 100%;">🔄 রেটঃ</span>
+                                <span style="width: 100%;text-align: right;"><strong id="buy_parcent"></strong></span>
+                            </span>
+
+                        </span>
+                        <span style="display: block;">
+                            <span style="display: flex;justify-content: space-between;">
+                                <span style="width: 100%;">🔄 মুনাফাঃ</span>
+                                <span style="width: 100%;text-align: right;"><strong id="profit"></strong> ৳</span>
+                            </span>
+                        </span>
+                    </span>
+                    <span id="share_sale_info" style="width: 100%;border: 1px solid #0000001c;padding: 3px 3px;">
+                        <span
+                            style="display: block;text-align: center;font-weight: bold;border-bottom: 1px solid #0000001c;margin-bottom: 5px;">🕒
+                            বিবরনঃ</span>
+                        <span style="display: block;">
+                            <span style="display: flex;justify-content: space-between;">
+                                <span style="width: 100%;">🕒সময়ঃ </span>
+                                <span style="width: 100%;font-size: 11px"><strong id="pay_time"></strong></span>
+                            </span>
+                        </span>
+                        <span style="display: block;">
+                            <span style="display: flex;justify-content: space-between;">
+                                <span style="width: 100%;">🕒পূর্ববর্তীঃ</span>
+                                <span style="width: 100%;font-size: 11px"><strong id="last_time"></strong></span>
+                            </span>
+                        </span>
+                        <span style="display: block;">
+                            <span style="display: flex;justify-content: space-between;">
+                                <span style="width: 100%;">🕒পরবর্তীঃ</span>
+                                <span style="width: 100%;font-size: 11px"><strong id="left_time"></strong></span>
+                            </span>
+                        </span>
+                    </span>
+                </div>
+                <button class="confirm-btn " id="confirm-btn-saleNow" style="font-family: 'SolaimanLipi', sans-serif;">✅
+                    বাতিল নিশ্চিত করুন</button>
+
+
+            </div>
+        </div>
+    </div>
+</div>
+<div class="modal fade" id="detailShareModal" tabindex="-1" aria-labelledby="saleShareModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content"
+            style="background: #e0e0e0; color: white;     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2); ">
+            <div class="modal-header">
+                <h1 class="modal-title fs-5" id="buyShareModalLabel" style="width: 100%;">বিনিয়োগ বিস্তারিত</h1>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body" style="padding: 0 5px 15px 5px;">
+                <div class="msg"></div>
+
+                <div class="modal-title" id=""
+                    style="border: 2px solid #c1b9b9;background: #ffff003d;margin-bottom: 15px;border-radius: 5px;line-height: 23px;">
+                    <span style="display: block;font-size: 24px;padding: 5px 10px;"><strong
+                            id="dtl_sale_companyName"></strong></span>
+                    <span style="font-size: 15px;display: block;">( বিনিয়োগ সংখ্যা : <strong
+                            id="dtl_shareshonkha"></strong>)</span>
+                </div>
+                <div class="info-row">
+                    <input type="hidden" id="share_id">
+                    <span id="share_buy_info" style="width: 100%;border: 1px solid #0000001c;padding: 3px 3px;">
+                        <span
+                            style="display: block;text-align: center;font-weight: bold;border-bottom: 1px solid #0000001c;margin-bottom: 5px;">🔄
+                            বিনিয়োগ</span>
+
+                        <span style="display: block;">
+                            <span style="display: flex;justify-content: space-between;">
+                                <span>🔄 মূল্যঃ </span>
+                                <span><strong id="dtl_buy_price"></strong> ৳</span>
+                            </span>
+                        </span>
+
+                        <span style="display: block;">
+                            <span style="display: flex;justify-content: space-between;">
+                                <span>🔄 রেটঃ:</span>
+                                <span><strong id="dtl_buy_parcent"></strong></span>
+                            </span>
+
+                        </span>
+                        <span style="display: block;">
+                            <span style="display: flex;justify-content: space-between;">
+                                <span>🔄 মোট মূল্যঃ</span>
+                                <span><strong id="dtl_buy_total_Price"></strong> ৳</span>
+                            </span>
+                        </span>
+                    </span>
+                    <span id="share_sale_info" style="width: 100%;border: 1px solid #0000001c;padding: 3px 3px;">
+                        <span
+                            style="display: block;text-align: center;font-weight: bold;border-bottom: 1px solid #0000001c;margin-bottom: 5px;">💰
+                            বর্তমানঃ/বিক্রিতঃ </span>
+                        <span style="display: block;">
+                            <span style="display: flex;justify-content: space-between;">
+                                <span>💰 মূল্যঃ </span>
+                                <span><strong id="dtl_sale_share_Price"></strong> ৳</span>
+                            </span>
+                        </span>
+                        <span style="display: block;">
+                            <span style="display: flex;justify-content: space-between;">
+                                <span>💰 রেটঃ:</span>
+                                <span><strong id="dtl_current_parcent"></strong></span>
+                            </span>
+                        </span>
+                        <span style="display: block;">
+                            <span style="display: flex;justify-content: space-between;">
+                                <span>💰 মোট মূল্যঃ</span>
+                                <span><strong id="dtl_sale_total_Price"></strong> ৳</span>
+                            </span>
+                        </span>
+                    </span>
+                </div>
+
+
+            </div>
+        </div>
+    </div>
+</div>
+<div class="modal fade" id="ticket_info" tabindex="-1" aria-labelledby="ticket_infoLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content"
+            style="background: #e0e0e0; color: white;     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2); ">
+            <div class="modal-header">
+                <h1 class="modal-title fs-5" id="buyShareModalLabel" style="width: 100%;">টিকিট বিস্তারিত</h1>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <div class="msg"></div>
+
+                <div class="modal-title"
+                    style="display: flex;justify-content: space-between;border-bottom: 1px solid #00000026;">
+                    <div id="ticket_subject">asdasd</div>
+                    <div style="display: flex;gap: 5px;">
+                        <div id="ticket_status"><a href="#" class="btn btn-info btn-xs">status</a></div>
+                        <div id="ticket_status"><a href="#" class="btn btn-info btn-xs">status</a></div>
+                    </div>
+
+                </div>
+                <div class="info-row">
+                    <span></span>
+                    <span><strong id="massage"></strong></span>
+                </div>
+                <div id="reply_data">
+                    <div class="info-row">
+                        <span><strong></strong></span>
+                        <span><strong></strong></span>
+                    </div>
+                </div>
+
+                <button class="confirm-btn " id="confirm-btn-saleNow" style="font-family: 'SolaimanLipi', sans-serif;">✅
+                    বিক্রয় নিশ্চিত করুন</button>
+
+
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="signinModal" tabindex="-1" aria-labelledby="signinModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content"
+            style="background: linear-gradient(to right, #6c757d, #495057); color: white;     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2); ">
+            <div class="modal-header">
+                <h1 class="modal-title fs-5" id="buyShareModalLabel">লগইন</h1>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <div class="input-group mb-3">
+                    <span class="input-group-text form_icon" for="lusername"
+                        style="background: unset;border: 1px solid #5d656d;"><i class="fa fa-user"></i></span>
+                    <input type="text" class="form-control form_input" id="lusername" placeholder="Username">
+                </div>
+                <div class="input-group mb-3">
+                    <span class="input-group-text form_icon" for="lpassword"><i class="fa fa-key"></i></span>
+                    <input type="password" class="form-control form_input" id="lpassword" placeholder="Password">
+                    <i class="fa fa-eye toggle-password" toggle="#lpassword"
+                        style="position: absolute;top: 9px;right: 0px;font-size: 20px;color: #6a737b;"></i>
+                </div>
+
+            </div>
+            <div class="modal-footer" style="justify-content: center;">
+                <!-- <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button> -->
+                <button type="button" class="buy-btn" onclick="buyNowa()" style="width: 50%;">লগইন</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="signupModal" tabindex="-1" aria-labelledby="signupModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content"
+            style="background: linear-gradient(to right, #6c757d, #495057); color: white;     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2); ">
+            <div class="modal-header">
+                <h1 class="modal-title fs-5" id="buyShareModalLabel">রেজিস্ট্রেশন</h1>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <div class="input-group mb-3">
+                    <span class="input-group-text form_icon" for="rusername"
+                        style="background: unset;border: 1px solid #5d656d;"><i class="fa fa-user"></i></span>
+                    <input type="text" class="form-control form_input" id="rusername" placeholder="Username">
+                </div>
+                <div class="input-group mb-3">
+                    <span class="input-group-text form_icon" for="rphone"
+                        style="background: unset;border: 1px solid #5d656d;"><i class="fa fa-phone"></i></span>
+                    <input type="text" class="form-control form_input" id="rphone" placeholder="Phone Number">
+                </div>
+                <div class="input-group mb-3">
+                    <span class="input-group-text form_icon" for="remail"
+                        style="background: unset;border: 1px solid #5d656d;"><i class="fa fa-envelope"></i></span>
+                    <input type="text" class="form-control form_input" id="remail" placeholder="Email Address">
+                </div>
+                <div class="input-group mb-3">
+                    <span class="input-group-text form_icon" for="rpassword"><i class="fa fa-key"></i></span>
+                    <input type="password" class="form-control form_input" id="rpassword" placeholder="Password">
+                    <i class="fa fa-eye toggle-password" toggle="#rpassword"
+                        style="position: absolute;top: 9px;right: 0px;font-size: 20px;color: #6a737b;"></i>
+                </div>
+
+            </div>
+            <div class="modal-footer" style="justify-content: center;">
+                <!-- <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button> -->
+                <button type="button" class="buy-btn" onclick="buyNowa()" style="width: 50%;">রেজিস্ট্রেশন</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="deposit_appealModal" tabindex="-1" aria-labelledby="deposit_appealModalLabel"
+    aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content"
+            style="width: 100%; max-width: 420px; margin: 0px auto; font-family: 'SolaimanLipi', sans-serif; box-sizing: border-box; background: #dee2e6; border-radius: 16px; box-shadow: 0 10px 30px rgba(0,0,0,0.15);">
+            <div class="modal-header" style="display: unset;padding: 20px 20px 1px 20px;">
+                <h2 style="font-size: 20px; letter-spacing: 1px;position: relative;margin: 0;">💵 ডিপোজিট প্রুফ সাবমিশন
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"
+                        style="position: absolute;right: -5px;top: -5px;"></button>
+                </h2>
+            </div>
+            <div class="modal-body" style="overflow: auto;">
+                <div class="msg"></div>
+
+
+                <input type="hidden" id="dp_id_appeal">
+
+                <label style="font-weight: bold; margin-top: 10px; display: inline-block;">ডিপোজিট মেথড নির্বাচন
+                    করুন</label><br>
+                <select style="width: 100%; padding: 8px; margin: 10px 0; border-radius: 6px; border: 1px solid #ccc;"
+                    id="dp_appeal_method">
+                    <option value="" title="">Select</option>
+                    <option value="Nagad Parsonal" title="01326688740">Nagad Parsonal</option>
+                    <option value="বিকাশ এজেন্ট (ক্যাশ আউট)" title="01714687983">বিকাশ এজেন্ট (ক্যাশ আউট)</option>
+                    <option value="Roket Personal" title="Not Available">Roket Personal</option>
+                    <option value="Binance A/C" title="181470695">Binance A/C</option>
+                    <option value="Paypal" title="we are working on it...">Paypal</option>
+                    <option value="Visa Mastercard" title="we are working on it...">Visa Mastercard</option>
+                    <option value="Bank" title="we are working on it...">Bank</option>
+                    <option value="Wise" title="we are working on it...">Wise</option>
+                </select>
+
+                <label>Number:</label><br>
+                <div style="width: 100%;"><input type="text" readonly="" class="" id="dp_appeal_number"
+                        style="width: 100%; padding: 10px; margin: 10px 0; border-radius: 6px; border: 1px solid #ccc; box-sizing: border-box;">
+                </div>
+
+                <label>amount:</label><br>
+                <div style="width: 100%;"><input type="text" class="" id="amount"
+                        style="width: 100%; padding: 10px; margin: 10px 0; border-radius: 6px; border: 1px solid #ccc; box-sizing: border-box;">
+                </div>
+
+                <label>your number:</label><br>
+                <div style="width: 100%;"><input type="text" class="" id="by_number"
+                        style="width: 100%; padding: 10px; margin: 10px 0; border-radius: 6px; border: 1px solid #ccc; box-sizing: border-box;">
+                </div>
+
+                <label>transection number:</label><br>
+                <div style="width: 100%;"><input type="text" class="" id="transection"
+                        style="width: 100%; padding: 10px; margin: 10px 0; border-radius: 6px; border: 1px solid #ccc; box-sizing: border-box;">
+                </div>
+
+                <button onclick="dp_appeal_submit()" id="dp_appeal_btn"
+                    style="width: 100%; background: #6c757d; color: white; padding: 10px; border: none; border-radius: 6px; font-weight: bold; font-size: 14px; font-family: 'SolaimanLipi', sans-serif; cursor: pointer;">✅
+                    সাবমিট করুন</button>
+
+
+
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="close_account" tabindex="-1" aria-labelledby="deposit_appealModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content"
+            style="width: 100%; max-width: 420px; margin: 0px auto; font-family: 'SolaimanLipi', sans-serif; box-sizing: border-box; background: #dee2e6; border-radius: 16px; box-shadow: 0 10px 30px rgba(0,0,0,0.15);">
+            <div class="modal-header" style="display: unset;padding: 20px 20px 1px 20px;">
+                <h2 style="font-size: 20px; letter-spacing: 1px;position: relative;margin: 0;">💵 ডিপোজিট প্রুফ সাবমিশন
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"
+                        style="position: absolute;right: -5px;top: -5px;"></button>
+                </h2>
+            </div>
+            <div class="modal-body" style="overflow: auto;">
+                <div class="msg"></div>
+
+
+                <div id="wdpart" class="hidden">
+
+                    <div class="container1" id="wdstep1">
+                        <h2>উত্তোলনের পরিমান</h2>
+                        <input type="number" id="wdamount" placeholder="৳ উত্তোলনের পরিমান লিখুন" />
+                        <div class="shortcut-buttons">
+
+                            <button type="button" onclick="wdsetAmount(1500)">৳১৫০০</button>
+                            <button type="button" onclick="wdsetAmount(2000)">৳২০০০</button>
+                            <button type="button" onclick="wdsetAmount(5000)">৳৫০০০</button>
+                            <button type="button" onclick="wdsetAmount(15000)">৳১৫০০০</button>
+                            <button type="button" onclick="wdsetAmount(20000)">৳২০০০০</button>
+                            <button type="button" onclick="wdsetAmount(25000)">৳২৫০০০</button>
+                        </div>
+                        <center>
+                            <h3 style="margin-top:20px;">মেথড নির্বাচন করুন</h3>
+                        </center>
+                        <div class="methods">
+                            <input type="radio" id="Bkash Personal" name="wdmethod" value="Bkash Personal" title="----">
+                            <label for="Bkash Personal">Bkash Personal</label>
+                            <input type="radio" id="Nagad Personal" name="wdmethod" value="Nagad Personal"
+                                title="------------">
+                            <label for="Nagad Personal">Nagad Personal</label>
+                            <input type="radio" id="Bank A/C" name="wdmethod" value="Bank A/C" title="--">
+                            <label for="Bank A/C">Bank A/C</label>
+                            <input type="radio" id="Binance A/C" name="wdmethod" value="Binance A/C"
+                                title="Please wait...">
+                            <label for="Binance A/C">Binance A/C</label>
+                            <input type="radio" id="Visa Master card" name="wdmethod" value="Visa Master card"
+                                title="Please wait">
+                            <label for="Visa Master card">Visa Master card</label>
+                            <input type="radio" id="Paypal A/C" name="wdmethod" value="Paypal A/C" title="Please wait">
+                            <label for="Paypal A/C">Paypal A/C</label>
+                        </div>
+                        <button class="btn" onclick="wdshowDetails()">কন্টিনিউ</button>
+                    </div>
+
+                    <div class="container1 hidden" id="wdstep2">
+                        <h2 id="wdmethodTitle">মেথড তথ্য</h2>
+                        <p>উত্তোলন করার জন্য সঠিক একাউন্ট নাম্বার দিন।</p>
+
+                        <input type="text" id="wdnumber" placeholder=" একাউন্ট নাম্বার লিখুন">
+                        <button class="btn" onclick="submitwithdraw()">সাবমিট করুন</button>
+                    </div>
+
+                    <div id="wdpopup" class="popup hidden">✅ উত্তোল্পন এর আবেদন সফলভাবে গ্রহণ করা হয়েছে!</div>
+                    <div id="wderror" class="error_popup hidden"></div>
+
+                </div>
+
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="js/jquery.min.js"></script>
+<script src="js/bootstrap.bundle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<link href="https://cdn.datatables.net/2.2.1/css/dataTables.bootstrap4.css" rel="stylesheet">
+
+<script src="https://code.jquery.com/jquery-3.7.1.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.3/umd/popper.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/4.5.2/js/bootstrap.min.js"></script>
+<script src="https://cdn.datatables.net/2.2.1/js/dataTables.js"></script>
+<script src="https://cdn.datatables.net/2.2.1/js/dataTables.bootstrap4.js"></script>
+<script>
+    $('.table').DataTable({
+        "searching": false,
+        "lengthChange": false,
+        "pageLength": 10
+    });
+
+    function visit_page(url, delay) {
+        setTimeout(() => {
+            location.href = url;
+        }, delay);
+    }
+    function loginForm() {
+        var l_email = document.getElementById("l_email").value;
+        var l_password = document.getElementById("l_password").value;
+        var action = "login";
+        $.ajax({
+            url: "market_action.php",
+            type: "POST",
+            dataType: "text",
+            data: {
+                action: action,
+                l_email: l_email,
+                l_password: l_password
+            },
+            success: function (a) {
+                var response = JSON.parse(a);
+                if (response.success === 'no') {
+                    showErrorAlert(response.msg);
+                } else {
+                    showSuccessAlert();
+                    visit_page("https://bdstock24.com", 1000);
+
+
+                }
+            }
+        });
+    }
+
+    function registrationForm() {
+        var r_name = document.getElementById("r_name").value;
+        var r_email = document.getElementById("r_email").value;
+        var r_phone = document.getElementById("r_phone").value;
+        var r_password = document.getElementById("r_password").value;
+        var refer_username = document.getElementById("refer_username").value;
+        var action = "register";
+        $.ajax({
+            url: "market_action.php",
+            type: "POST",
+            dataType: "text",
+            data: {
+                action: action,
+                r_name: r_name,
+                r_email: r_email,
+                r_phone: r_phone,
+                r_password: r_password,
+                refer_username: refer_username
+            },
+            success: function (a) {
+                var response = JSON.parse(a);
+                if (response.success === 'no') {
+                    showErrorAlert(response.msg);
+                } else {
+                    showSuccessAlert();
+                    visit_page("https://bdstock24.com", 1000);
+                }
+            }
+        });
+    }
+</script>
+<script>
+    $(".toggle-password").click(function () {
+
+        $(this).toggleClass("fa-eye fa-eye-slash");
+        var input = $($(this).attr("toggle"));
+        if (input.attr("type") == "password") {
+            input.attr("type", "text");
+        } else {
+            input.attr("type", "password");
+        }
+    });
+</script>
+
+<script>
+    function selectmethod(number, method) {
+        document.getElementById("req-deposit-to").value = number;
+        document.getElementById("depositMethod").value = method;
+    } 
+</script>
+
+<script>
+
+    function depositPost() {
+
+        var amount = document.getElementById("req-deposit-amount").value;
+        var depositmethod = document.getElementById("depositMethod").value;
+        var from = document.getElementById("req-deposit-from").value;
+        var to = document.getElementById("req-deposit-to").value;
+        var transection_number = document.getElementById("req-deposit-transaction_number").value;
+        $.ajax({
+            url: "deposit.php",
+            type: "post",
+            dataType: "text",
+            data: {
+                transection_number: transection_number,
+                depositmethod: depositmethod,
+                from: from,
+                to: to,
+                amount: amount
+            },
+            success: function (a) {
+                var respData2 = JSON.parse(a);
+                $('#status_data').html(respData2.statues);
+                // $('#requestDepositModal').modal('show');
+            }
+        });
+
+    } 
+</script>
+
+<script>
+
+    function withdrawPost() {
+
+        var withdraw_amount = document.getElementById("req-withdraw-amount").value;
+        var withdraw_method = document.getElementById("withdraw_method").value;
+        var withdraw_to = document.getElementById("req-withdraw-to").value;
+        var account_type = document.getElementById("withdraw_account_type").value;
+        $.ajax({
+            url: "withdraw.php",
+            type: "post",
+            dataType: "text",
+            data: {
+                withdraw_method: withdraw_method,
+                account_type: account_type,
+                withdraw_to: withdraw_to,
+                withdraw_amount: withdraw_amount
+            },
+            success: function (a) {
+                var respData4 = JSON.parse(a);
+                $('#status_data').html(respData4.wstatues);
+            }
+        });
+
+    } 
+</script>
+<script>
+
+    function PasswordChange() {
+
+        var current_password = document.getElementById("current_password").value;
+        var new_password = document.getElementById("new_password").value;
+        var confirm_password = document.getElementById("confirm_password").value;
+        $.ajax({
+            url: "changepassword.php",
+            type: "post",
+            dataType: "text",
+            data: {
+                current_password: current_password,
+                new_password: new_password,
+                confirm_password: confirm_password
+            },
+            success: function (a) {
+                var respData4 = JSON.parse(a);
+                $('#status_data').html(respData4.statues);
+            }
+        });
+
+    } 
+</script>
+
+<script>
+
+
+    setInterval(updatePricesScroll, 1000);
+
+    function updatePricesScroll() {
+        $.ajax({
+            url: 'market_action.php',
+            type: 'post',
+            dataType: 'json',
+            data: { action: 'get_update_comlist' },
+            success: function (data) {
+                if (Array.isArray(data)) {
+                    data.forEach(c => {
+                        const wrapper = document.getElementById(`scroll_company_item-${c.id}`);
+                        const chgCell = wrapper ? wrapper.querySelector('i') : null;
+
+                        if (chgCell && !isNaN(parseFloat(c.parcent))) {
+                            const percent = parseFloat(c.parcent);
+                            chgCell.innerHTML = `${percent.toFixed(2)}% ${percent >= 0
+                                ? '<span style="color:var(--up);font-weight:bold;">▲</span>'
+                                : '<span style="color:var(--down);font-weight:bold;">▼</span>'}`;
+
+                            wrapper.className = `change ${percent >= 0 ? 'price-up' : 'price-down'}`;
+                            wrapper.classList.add('flash');
+                            setTimeout(() => wrapper.classList.remove('flash'), 300);
+                        } else if (!wrapper) {
+                            console.warn(`Wrapper not found for id ${c.id}`);
+                        }
+                    });
+                } else {
+                    console.warn('Unexpected data format:', data);
+                }
+            },
+            error: function (xhr, status, error) {
+                console.error('Error fetching prices:', error);
+                console.log('Response:', xhr.responseText);
+            }
+        });
+    }
+
+</script>
+<script>
+
+
+</script>
+
+</body>
+
+</html>

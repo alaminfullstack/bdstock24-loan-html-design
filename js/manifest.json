@@ -1,0 +1,43 @@
+{
+    "name": "Bdstock24",
+    "short_name": "bds-24",
+    "start_url": "/",
+    "display": "fullscreen",
+    "background_color": "#f5f2f0",
+    "theme_color": "#f5f2f0",
+    "orientation": "portrait-primary",
+    "icons": [
+      {
+        "src": "apps/icons/icon-192x192.png",
+        "type": "image/png", "sizes": "72x72"
+      },
+      {
+        "src": "apps/icons/icon-192x192.png",
+        "type": "image/png", "sizes": "96x96"
+      },
+      {
+        "src": "apps/icons/icon-192x192.png",
+        "type": "image/png","sizes": "128x128"
+      },
+      {
+        "src": "apps/icons/icon-192x192.png",
+        "type": "image/png", "sizes": "144x144"
+      },
+      {
+        "src": "apps/icons/icon-192x192.png",
+        "type": "image/png", "sizes": "152x152"
+      },
+      {
+        "src": "apps/icons/icon-192x192.png",
+        "type": "image/png", "sizes": "192x192"
+      },
+      {
+        "src": "apps/icons/icon-192x192.png",
+        "type": "image/png", "sizes": "384x384"
+      },
+      {
+        "src": "apps/icons/icon-192x192.png",
+        "type": "image/png", "sizes": "512x512"
+      }
+    ]
+  }
